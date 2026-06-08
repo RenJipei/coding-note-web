@@ -1,0 +1,19 @@
+{
+  "name": "coding-note-web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vue-cli-service serve",
+    "build": "vue-cli-service build"
+  },
+  "dependencies": {
+    "vue": "2.7.14",
+    "element-ui": "2.15.14",
+    "vue2-editor": "2.10.3",
+    "axios": "1.6.2"
+  },
+  "devDependencies": {
+    "@vue/cli-service": "5.0.8",
+    "vue-template-compiler": "2.7.14"
+  }
+}
